@@ -1,0 +1,96 @@
+FocusFlow – Privacy Policy
+
+Last Updated: 10 December 2025
+
+Your privacy is important to us. This Privacy Policy explains how the FocusFlow app (“we,” “our,” or “the app”) handles your information. FocusFlow is designed with privacy in mind and does not collect, store, or transmit any personal data to external servers.
+
+1. Information We Collect
+
+FocusFlow does not collect any personal information from you.
+
+The app does not require an account, email address, username registration, or any identifiable user data.
+
+Local Data Only
+
+The following data is stored only on your device and never leaves it:
+
+Tasks you create
+
+Notes or descriptions
+
+Timer history sessions
+
+App settings or preferences
+
+This data is stored using Apple’s Core Data and is protected by standard iOS security measures.
+
+We cannot access this data, and it is not shared with any third party.
+
+2. How Your Data Is Used
+
+All data within FocusFlow is used exclusively for the core features of the app:
+
+Managing your to-do tasks
+
+Displaying your timer sessions
+
+Showing motivational quotes
+
+No data is transferred, uploaded, or analyzed outside your device.
+
+3. Data Sharing
+
+We do not share, sell, rent, or disclose your information to:
+
+Third-party advertisers
+
+Analytics services
+
+External servers
+
+Social media platforms
+
+Your data is private — only you can access it.
+
+4. Third-Party Services
+
+FocusFlow does not use:
+
+Third-party SDKs
+
+Analytics tools (like Firebase, Google Analytics)
+
+Advertising networks
+
+External databases
+
+Everything functions locally on your device.
+
+5. Security
+
+FocusFlow relies on Apple’s built-in encryption and iOS security infrastructure for data stored on the device.
+
+We do not implement any custom encryption or cryptography.
+
+6. Children’s Privacy
+
+FocusFlow is safe for all ages. Because the app collects no personal information, it complies with COPPA and similar privacy regulations.
+
+7. Your Choices
+
+Since data is stored locally:
+
+You may delete the app at any time to remove all stored data.
+
+Reinstalling the app resets it to a clean state.
+
+8. Changes to This Privacy Policy
+
+We may update this Privacy Policy to reflect improvements or changes. Any updates will be posted with a new revision date.
+
+9. Contact Us
+
+If you have any questions about this Privacy Policy or FocusFlow, you may contact:
+
+Developer: Umar Suhail
+Email: umersuhail99@gmail.com
